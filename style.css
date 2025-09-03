@@ -1,0 +1,82 @@
+/* Fondo oscuro */
+.bg-dark {
+  background: #000 !important;
+}
+
+/* Tarjeta con glassmorphism oscuro */
+.glass-card {
+  background: rgba(25, 25, 25, 0.85);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  max-width: 1000px;
+  width: 95%;
+  color: #fff;
+}
+
+/* Títulos */
+.app-title {
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.section-title {
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Caja de vista previa */
+.color-box {
+  width: 220px;
+  height: 140px;
+  border-radius: 15px;
+  border: 2px solid #444;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  transition: transform 0.2s ease;
+}
+.color-box:hover {
+  transform: scale(1.05);
+}
+
+/* Inputs numéricos pequeños */
+.small-input {
+  width: 90px;
+  display: inline-block;
+  margin-top: 5px;
+  background: #111;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+/* Inputs generales */
+.form-control {
+  background: #111;
+  color: #fff;
+  border: 1px solid #444;
+}
+.form-control:focus {
+  background: #111;
+  color: #fff;
+  border-color: #888;
+  box-shadow: none;
+}
+
+/* Sliders personalizados */
+.custom-range::-webkit-slider-thumb {
+  background: #fff;
+}
+.custom-range::-moz-range-thumb {
+  background: #fff;
+}
+
+/* Texto */
+p {
+  font-size: 1.1rem;
+  color: #fff;
+}
+#rgbText, #hexText {
+  font-weight: bold;
+  font-family: monospace;
+  color: #fff;
+}
